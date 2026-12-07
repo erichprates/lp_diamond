@@ -1,6 +1,6 @@
 # Diamond Residencial | Landing page
 
-**Link de teste:** https://lp-diamond.vercel.app (atualizado em 07/12/2026 às 15:35)
+**Link de teste:** https://lp-diamond.vercel.app (atualizado em 07/12/2026 às 15:55)
 
 Cada push na branch `main` publica de novo neste endereço.
 
