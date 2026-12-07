@@ -253,7 +253,7 @@ export const diamond: Empreendimento = {
   ],
 
   rodape: {
-    creci: "[A CONFIRMAR: CRECI]",
+    creci: "CRECI 20.651",
     registro: "[A CONFIRMAR: número do registro]",
     incorporacao: "[A CONFIRMAR: razão social]",
     avisos: [
