@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { coli, empreendimento as e, marca } from "@/content";
+import { IconeInstagram } from "./Icones";
 
 function Marcado({ texto }: { texto: string }) {
   return texto.startsWith("[A CONFIRMAR") ? <span className="marcacao">{texto}</span> : <>{texto}</>;
@@ -36,10 +37,18 @@ export function Rodape() {
         <p className="py-5 text-[0.72rem] leading-relaxed text-grafite-suave md:py-8 md:text-[0.8rem]">{r.avisos.join(" ")}</p>
 
         <div className="flex flex-col gap-2.5 text-[0.75rem] text-grafite-suave sm:flex-row sm:items-center sm:justify-between md:text-[0.8rem]">
-          <ul className="flex gap-6 sm:order-2">
-            <li><a href="/privacidade" className="inline-block py-1 underline underline-offset-4 hover:text-azul">Política de Privacidade</a></li>
-            <li><a href={coli.instagram} target="_blank" rel="noopener noreferrer" className="inline-block py-1 underline underline-offset-4 hover:text-azul">Instagram</a></li>
-          </ul>
+          <div className="flex items-center justify-between gap-5 sm:order-2 sm:justify-end">
+            <a href="/privacidade" className="inline-block py-1 underline underline-offset-4 hover:text-azul">Política de Privacidade</a>
+            <a
+              href={coli.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram da Coli"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-linha text-azul transition-colors hover:border-azul hover:bg-azul hover:text-white"
+            >
+              <IconeInstagram />
+            </a>
+          </div>
           <p>© {new Date().getFullYear()} Coli Empreendimentos. Todos os direitos reservados.</p>
         </div>
       </div>
