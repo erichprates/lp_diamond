@@ -105,7 +105,7 @@ export function Galeria({ imagens }: { imagens: Imagem[] }) {
         </div>
       </div>
 
-      <Dialogo aberto={aberta !== null} aoFechar={() => setAberta(null)} rotulo="Imagem ampliada" className="sobre-escuro">
+      <Dialogo aberto={aberta !== null} aoFechar={() => setAberta(null)} rotulo="Imagem ampliada" className="sobre-escuro !bg-noite">
         {img && aberta !== null && (
           <div className="flex h-full w-full flex-col text-white">
             <div className="flex items-center justify-between px-5 py-4 md:px-8">

@@ -31,9 +31,9 @@ export function Projeto() {
 
         <ul className="mt-16 grid grid-cols-2 gap-px overflow-hidden rounded-[1.25rem] bg-linha md:mt-24 lg:grid-cols-4">
           {p.numeros.map((n, i) => (
-            <Revelar como="li" key={n.rotulo} atraso={i * 90} className="bg-areia px-5 py-8 md:px-8 md:py-10">
+            <Revelar como="li" key={n.rotulo} atraso={i * 90} className={`bg-areia px-5 py-8 md:px-8 md:py-10 ${n.valor.length > 10 || n.rotulo.length > 30 ? "col-span-2 lg:col-span-1" : ""}`}>
               <Image src={`/marca/icones/${n.icone}.svg`} alt="" width={44} height={44} unoptimized className="h-11 w-11" />
-              <span className="mt-5 block text-[clamp(1.35rem,2.6vw,2.1rem)] font-light leading-tight tracking-[-0.02em] text-azul">{n.valor}</span>
+              <span className="mt-5 block whitespace-nowrap text-[clamp(1.45rem,2vw,1.8rem)] font-light leading-tight tracking-[-0.02em] text-azul">{n.valor}</span>
               <span className="mt-1.5 block text-[0.92rem] leading-snug text-grafite-suave">{n.rotulo}</span>
             </Revelar>
           ))}

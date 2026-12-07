@@ -17,7 +17,7 @@ export function Confianca() {
         </Revelar>
         <ul className="grid grid-cols-3 divide-x divide-white/25 border-y border-white/25 py-7">
           {c.numeros.map((n, i) => (
-            <Revelar como="li" key={n.rotulo} atraso={i * 110} className="px-3 text-center first:pl-0 last:pr-0 sm:px-6">
+            <Revelar como="li" key={n.rotulo} atraso={i * 110} className="px-2 text-center sm:px-6">
               <span className="block text-[clamp(1.7rem,4.4vw,3.2rem)] font-light leading-none tracking-[-0.03em]">{n.valor}</span>
               <span className="mt-2 block text-[0.78rem] leading-snug text-white sm:text-sm">{n.rotulo}</span>
             </Revelar>

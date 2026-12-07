@@ -105,9 +105,9 @@ export const diamond: Empreendimento = {
     ],
     numeros: [
       { valor: "2 ou 3", rotulo: "suítes", icone: "casa" },
+      { valor: "2 ou 3", rotulo: "vagas de garagem", icone: "chave" },
       { valor: "78,86 a 190,51 m²", rotulo: "nas metragens das plantas", icone: "trena" },
       { valor: "13", rotulo: "opções de planta, entre apartamentos e coberturas", icone: "planta" },
-      { valor: "2 ou 3", rotulo: "vagas de garagem", icone: "chave" },
     ],
     diferenciais: [
       "Estrutura em concreto armado",
