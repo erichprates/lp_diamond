@@ -18,16 +18,16 @@ export function AcoesFixas() {
   return (
     <>
       <div
-        className={`fixed inset-x-0 bottom-0 z-40 border-t border-linha bg-white px-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 transition-transform duration-500 md:hidden ${
+        className={`fixed inset-x-0 bottom-0 z-40 border-t border-linha bg-white px-3 pb-[max(0.625rem,env(safe-area-inset-bottom))] pt-2.5 transition-transform duration-500 md:hidden ${
           visivel ? "translate-y-0" : "translate-y-full"
         }`}
         aria-hidden={!visivel}
       >
-        <div className="grid grid-cols-2 gap-2.5">
-          <a href="#contato" tabIndex={visivel ? 0 : -1} className="botao botao-linha !min-h-12 !px-3 !text-[0.9rem]">
+        <div className="grid grid-cols-[1.3fr_1fr] gap-2">
+          <a href="#contato" tabIndex={visivel ? 0 : -1} className="botao botao-linha !min-h-12 whitespace-nowrap !px-2 !text-[0.85rem]">
             Receber apresentação
           </a>
-          <BotaoWhatsApp mensagem={e.whatsapp.mensagemPadrao} local="barra-fixa" className="botao botao-azul !min-h-12 !px-3 !text-[0.9rem]">
+          <BotaoWhatsApp mensagem={e.whatsapp.mensagemPadrao} local="barra-fixa" className="botao botao-azul !min-h-12 whitespace-nowrap !px-2 !text-[0.85rem]">
             WhatsApp
           </BotaoWhatsApp>
         </div>

@@ -254,8 +254,8 @@ export const diamond: Empreendimento = {
 
   rodape: {
     creci: "[A CONFIRMAR: CRECI]",
-    registro: "[A CONFIRMAR: número do registro de incorporação]",
-    incorporacao: "[A CONFIRMAR: razão social da incorporadora]",
+    registro: "[A CONFIRMAR: número do registro]",
+    incorporacao: "[A CONFIRMAR: razão social]",
     avisos: [
       "Imagens meramente ilustrativas. Metragens e imagens sujeitas a alterações.",
       "Móveis, utensílios e equipamentos não fazem parte do memorial descritivo. O detalhamento de serviços, equipamentos e acabamentos consta no memorial descritivo.",
