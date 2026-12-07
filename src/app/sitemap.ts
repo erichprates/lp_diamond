@@ -1,10 +1,17 @@
 import type { MetadataRoute } from "next";
-
-const base = process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
+import { empreendimento as e } from "@/content";
+import { absoluta, SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const hoje = new Date();
   return [
-    { url: `${base}/`, changeFrequency: "weekly", priority: 1 },
-    { url: `${base}/privacidade`, changeFrequency: "yearly", priority: 0.2 },
+    {
+      url: `${SITE_URL}/`,
+      lastModified: hoje,
+      changeFrequency: "weekly",
+      priority: 1,
+      images: [absoluta("/og-diamond.jpg"), ...e.galeria.imagens.map((i) => absoluta(i.src.src))],
+    },
+    { url: `${SITE_URL}/privacidade`, lastModified: hoje, changeFrequency: "yearly", priority: 0.2 },
   ];
 }

@@ -4,6 +4,7 @@ import "./globals.css";
 import { empreendimento } from "@/content";
 import { Rastreamento } from "@/components/Rastreamento";
 import { RolagemSuave } from "@/components/RolagemSuave";
+import { INDEXAVEL, SITE_URL } from "@/lib/site";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -12,14 +13,14 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000");
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: empreendimento.seo.titulo,
+  metadataBase: new URL(SITE_URL),
+  title: { default: empreendimento.seo.titulo, template: `%s | ${empreendimento.nome}` },
   description: empreendimento.seo.descricao,
+  applicationName: empreendimento.nome,
+  authors: [{ name: "Coli Empreendimentos" }],
+  publisher: "Coli Empreendimentos",
+  category: "Imóveis",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -28,10 +29,14 @@ export const metadata: Metadata = {
     siteName: empreendimento.nome,
     title: empreendimento.seo.titulo,
     description: empreendimento.seo.descricao,
-    images: [{ url: "/og-diamond.jpg", width: 1200, height: 630, alt: "Perspectiva artística da fachada do Diamond Residencial" }],
+    images: [{ url: "/og-diamond.jpg", width: 1200, height: 630, type: "image/jpeg", alt: "Perspectiva artística da fachada do Diamond Residencial" }],
   },
   twitter: { card: "summary_large_image", title: empreendimento.seo.titulo, description: empreendimento.seo.descricao, images: ["/og-diamond.jpg"] },
-  robots: { index: true, follow: true },
+  robots: INDEXAVEL
+    ? { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } }
+    : { index: false, follow: false },
+  // Código de verificação do Google Search Console (opcional).
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } : undefined,
   formatDetection: { telephone: false },
 };
 

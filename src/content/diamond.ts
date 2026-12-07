@@ -47,9 +47,9 @@ export const diamond: Empreendimento = {
   local: "Praia das Toninhas, Ubatuba",
   endereco: "Av. Caraguatatuba, s/n, Bairro das Toninhas, Ubatuba, SP",
   seo: {
-    titulo: "Diamond Residencial | Praia das Toninhas, Ubatuba | Realização Coli",
+    titulo: "Diamond Residencial | Apartamentos nas Toninhas, Ubatuba",
     descricao:
-      "Apartamentos de 2 ou 3 suítes e coberturas, de 78,86 m² a 190,51 m², a poucos passos da Praia das Toninhas, em Ubatuba. Obra retomada. Realização Coli.",
+      "Apartamentos de 2 ou 3 suítes e coberturas, de 78 a 190 m², a poucos passos da Praia das Toninhas, em Ubatuba (SP). Obra retomada. Realização Coli.",
   },
   whatsapp: { mensagemPadrao: "Olá! Quero saber mais sobre o Diamond Residencial." },
 

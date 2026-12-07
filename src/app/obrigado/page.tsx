@@ -4,7 +4,7 @@ import Link from "next/link";
 import { BotaoWhatsApp } from "@/components/BotaoWhatsApp";
 import { empreendimento as e, marca } from "@/content";
 
-export const metadata: Metadata = { title: `Recebemos seu contato | ${e.nome}`, robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Recebemos seu contato", robots: { index: false, follow: false } };
 
 export default function Obrigado() {
   return (

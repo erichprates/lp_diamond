@@ -3,7 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { empreendimento as e, marca } from "@/content";
 
-export const metadata: Metadata = { title: `Política de Privacidade | ${e.nome}`, alternates: { canonical: "/privacidade" } };
+const descricao = `Como a Coli trata os dados enviados pelos formulários do ${e.nome}: quais dados são coletados, para que são usados e quais são os seus direitos.`;
+
+export const metadata: Metadata = {
+  title: "Política de Privacidade",
+  description: descricao,
+  alternates: { canonical: "/privacidade" },
+  openGraph: { title: `Política de Privacidade | ${e.nome}`, description: descricao, url: "/privacidade", type: "article", locale: "pt_BR" },
+};
 
 const BLOCOS = [
   {
